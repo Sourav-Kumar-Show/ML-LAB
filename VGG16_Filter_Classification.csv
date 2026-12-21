@@ -1,0 +1,25 @@
+Layer,Filter,Classification,Low Frequency Ratio
+Conv3_1,57,High Pass,0.0650077
+Conv3_1,12,High Pass,0.09129662
+Conv3_1,140,High Pass,0.09283228
+Conv3_1,125,High Pass,0.098849304
+Conv3_1,114,High Pass,0.08605248
+Conv3_1,71,High Pass,0.058542293
+Conv3_1,52,High Pass,0.08727952
+Conv3_1,44,High Pass,0.08134
+Conv3_2,216,High Pass,0.08512077
+Conv3_2,16,High Pass,0.08054651
+Conv3_2,15,High Pass,0.06146557
+Conv3_2,47,High Pass,0.0936739
+Conv3_2,111,High Pass,0.07130712
+Conv3_2,119,High Pass,0.06282721
+Conv3_2,13,High Pass,0.07237872
+Conv3_2,101,High Pass,0.06755149
+Conv3_3,214,High Pass,0.07636548
+Conv3_3,112,High Pass,0.09570854
+Conv3_3,229,High Pass,0.076900214
+Conv3_3,142,High Pass,0.08666505
+Conv3_3,3,High Pass,0.107600205
+Conv3_3,81,High Pass,0.08195733
+Conv3_3,216,High Pass,0.07016249
+Conv3_3,174,High Pass,0.06249939
